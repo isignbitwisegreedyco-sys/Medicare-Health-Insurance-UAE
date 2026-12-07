@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Medicare Health Insurance | CBUAE Licensed Insurance Broker &amp; DHA Intermediary</title>
+  <title>UAE Health Insurance — Interactive Portfolio Prototype</title>
 
   <!-- Google Fonts: Plus Jakarta Sans (Corporate Headings) & Inter (Tabular Insurance Data & Policy Wordings) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -95,6 +95,7 @@
 </head>
 
 <body class="bg-white text-corp-navy antialiased selection:bg-blue-100 selection:text-corp-navy">
+  <div role="alert" style="position:sticky;top:0;z-index:9999;background:#fff7ed;color:#7c2d12;border-bottom:2px solid #fdba74;padding:12px 16px;text-align:center;font:600 14px/1.45 system-ui">Portfolio prototype only. Not affiliated with an insurer or government authority. All plan, pricing, regulatory and coverage details are illustrative and unverified. No real quote, policy, claim or callback is created. Do not enter personal, medical, visa or payment details.</div>
 
   <!-- ======================================================================= -->
   <!-- TOAST NOTIFICATION CONTAINER (Replaces native alert/confirm)            -->
@@ -1476,7 +1477,7 @@
 
               <label class="flex items-start gap-2.5 text-xs text-corp-navy leading-relaxed cursor-pointer">
                 <input type="checkbox" id="consent-1" onchange="validateConsentGate()" class="mt-0.5 accent-corp-blue rounded shrink-0" />
-                <span><strong>[Required] UAE PDPL Data &amp; Nationality Processing Consent:</strong> I authorize Medicare Health Insurance (CBUAE Licensed Broker) to process my personal, nationality, visa, salary, and medical/BMI data with licensed UAE insurers and TPAs to generate accurate, profile-specific quotations.</span>
+                <span><strong>Demo prototype notice:</strong> This portfolio demo does not submit or save information. Please do not enter real personal, nationality, visa, salary, or medical data.</span>
               </label>
 
               <label class="flex items-start gap-2.5 text-xs text-corp-navy leading-relaxed cursor-pointer">
@@ -4328,7 +4329,7 @@
       const amt = document.getElementById('claim-amount').value;
       closeModal('claim-modal');
       e.target.reset();
-      showToast(`Claim request for AED ${Number(amt).toLocaleString()} at ${hosp} submitted to TPA Desk.`, 'success');
+      showToast('Demo only: no claim was sent or saved.', 'warning');
     }
 
     function submitCallbackForm(e) {
@@ -4336,7 +4337,7 @@
       const name = document.getElementById('cb-name').value.trim();
       closeModal('callback-modal');
       e.target.reset();
-      showToast(`Thank you, ${name}. A CBUAE-licensed advisor will call you within 5 minutes.`, 'success');
+      showToast('Demo only: no callback was sent and no advisor will contact you.', 'warning');
     }
 
     ['wording-modal', 'hospital-modal', 'compare-modal', 'callback-modal', 'claim-modal'].forEach(id => {
